@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "app.maesil.speakloop",
+      "sha256_cert_fingerprints": [
+        "71:A8:0F:EA:D3:1E:06:EA:74:2B:A4:44:E0:CA:BB:0E:DF:78:13:5B:E3:5E:A5:0C:CD:10:11:6B:2F:A6:E6:EA"
+      ]
+    }
+  }
+]
